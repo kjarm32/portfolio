@@ -69,14 +69,14 @@
 
     <a class="featured-card" href="#aero-sae">
       <div class="featured-card-media">
-        <img src="assets/aero_sae_prior_season_aircraft.jpg"
-             alt="Aerospace SAE at Berkeley's prior-season aircraft in flight">
+        <img src="assets/aero_sae_upper_wing_cad_2026.png"
+             alt="Current upper-wing CAD showing lightened ribs and the tapered main spar">
       </div>
       <div class="featured-card-copy">
-        <span class="card-kicker">AIRCRAFT HARDWARE · CAD TO PROTOTYPE</span>
-        <h3>Aileron Design &amp; Fabrication</h3>
-        <p>Current aircraft aileron CAD, laser-cut parts, and a physical dry fit. Photo: the team's prior-season aircraft.</p>
-        <strong class="card-result">CAD → laser-cut parts → dry fit</strong>
+        <span class="card-kicker">AIRCRAFT STRUCTURES · CAD + PROTOTYPE</span>
+        <h3>Upper Wing Structures &amp; Aileron</h3>
+        <p>Rib spacing, lightening cutouts, spar integration, and an independent aileron hinge.</p>
+        <strong class="card-result">Python sizing → CAD → fit checks</strong>
       </div>
     </a>
 
@@ -414,63 +414,52 @@
 
 <section id="aero-sae" class="case-study compact-case aero-sae-case">
   <header class="case-header">
-    <p class="eyebrow">AEROSPACE SAE AT BERKELEY · CURRENT AIRCRAFT</p>
-    <h2>Aileron Design &amp; Fabrication</h2>
-    <p class="case-subtitle">CAD assembly · laser-cut plywood parts · prototype dry fit</p>
+    <p class="eyebrow">CAL AERO SAE · 2026–27 AIRCRAFT</p>
+    <h2>Upper Wing Structures &amp; Aileron</h2>
+    <p class="case-subtitle">Rib layout · lightening cutouts · independent hinge</p>
   </header>
 
   <div class="aero-sae-intro">
     <div class="aero-sae-copy">
       <p>
-        For this semester's aircraft, I am developing the aileron hardware. I modeled
-        the rib profiles, spar, and hinge-rod layout in CAD, then took the plywood parts through
-        laser cutting and a physical dry fit to check the geometry and interfaces.
+        I generated the upper-wing ribs from the CH10 airfoil and spanwise lift data,
+        then used a Python search to set repeatable rib spacing under preliminary bending,
+        deflection, and covering-sag limits. The current CAD has 14 rib stations per half
+        and uses 3.175 mm balsa.
       </p>
-      <p>The assembly is a working prototype; the hinge bearing, linkage, and final integration details are still being refined.</p>
+      <p>
+        I added rounded cutouts to the fixed ribs and modeled an aileron with two separate
+        hinge supports and its own box spar. The cutouts remove an estimated 53.1 g across
+        both upper rib sets; final spar fit, hinge hardware, and structural validation remain open.
+      </p>
     </div>
-    <figure class="figure-card aero-sae-aircraft-photo">
-      <a href="assets/aero_sae_prior_season_aircraft.jpg" target="_blank" rel="noopener noreferrer"
-         aria-label="Open full-size photo of the team's prior-season aircraft">
-        <img src="assets/aero_sae_prior_season_aircraft.jpg" loading="lazy"
-             alt="Aerospace SAE at Berkeley's blue and gold prior-season aircraft flying above the runway">
+    <figure class="figure-card aero-sae-interface-photo">
+      <a href="assets/aero_sae_upper_wing_hinge_detail_2026.png" target="_blank" rel="noopener noreferrer"
+         aria-label="Open full-size current upper-wing aileron interface CAD view">
+        <img src="assets/aero_sae_upper_wing_hinge_detail_2026.png" loading="lazy"
+             alt="Close CAD view of fixed and moving upper-wing ribs at the aileron interface">
       </a>
-      <figcaption><strong>Team aircraft in flight.</strong> The prior-season aircraft provides flight context for this semester's new aileron design.</figcaption>
+      <figcaption><strong>Aileron interface CAD.</strong> Split ribs and support rods; bushing fit and full travel still need verification.</figcaption>
     </figure>
   </div>
 
   <figure class="figure-card aero-sae-cad-hero">
-    <a href="assets/aero_sae_aileron_cad.png" target="_blank" rel="noopener noreferrer"
-       aria-label="Open full-size aileron assembly CAD view">
-      <img src="assets/aero_sae_aileron_cad.png" loading="lazy"
-           alt="CAD assembly showing aileron ribs, main spar, and hinge rods">
+    <a href="assets/aero_sae_upper_wing_cad_2026.png" target="_blank" rel="noopener noreferrer"
+       aria-label="Open full-size current upper-wing assembly CAD view">
+      <img src="assets/aero_sae_upper_wing_cad_2026.png" loading="lazy"
+           alt="Upper-wing CAD assembly showing lightened ribs, tapered box main spar, and aileron section">
     </a>
-    <figcaption><strong>Assembly CAD.</strong> The aileron rib, spar, and pivot-rod layout before fabrication.</figcaption>
+    <figcaption><strong>Current upper-wing CAD.</strong> Lightened fixed ribs and aileron geometry around a teammate-designed tapered box main spar.</figcaption>
   </figure>
 
   <div class="aero-sae-build-grid">
-    <figure class="figure-card cad-detail">
-      <a href="assets/aero_sae_aileron_profile_cad.png" target="_blank" rel="noopener noreferrer"
-         aria-label="Open full-size CAD side profile">
-        <img src="assets/aero_sae_aileron_profile_cad.png" loading="lazy"
-             alt="CAD side view of the nested wing and aileron rib profiles">
-      </a>
-      <figcaption><strong>Rib profile.</strong> Side view of the wing and aileron shapes.</figcaption>
-    </figure>
-    <figure class="figure-card cad-detail">
-      <a href="assets/aero_sae_aileron_hinge_cad.png" target="_blank" rel="noopener noreferrer"
-         aria-label="Open full-size aileron hinge detail CAD view">
-        <img src="assets/aero_sae_aileron_hinge_cad.png" loading="lazy"
-             alt="Close CAD view of the aileron rib around the hinge-rod interface">
-      </a>
-      <figcaption><strong>Hinge interface.</strong> Draft geometry around the aileron pivot rod.</figcaption>
-    </figure>
     <figure class="figure-card">
       <a href="assets/aero_sae_aileron_laser_cut.jpg" target="_blank" rel="noopener noreferrer"
          aria-label="Open full-size photo of laser-cut aileron pieces">
         <img src="assets/aero_sae_aileron_laser_cut.jpg" loading="lazy"
              alt="Laser-cut plywood wing and aileron rib pieces laid out on a cutting mat">
       </a>
-      <figcaption><strong>Laser-cut parts.</strong> The CAD profiles translated into plywood hardware.</figcaption>
+      <figcaption><strong>Laser-cut prototype.</strong> Earlier plywood rib parts used for fit checks.</figcaption>
     </figure>
     <figure class="figure-card">
       <a href="assets/aero_sae_aileron_dry_fit.jpeg" target="_blank" rel="noopener noreferrer"
@@ -478,7 +467,7 @@
         <img src="assets/aero_sae_aileron_dry_fit.jpeg" loading="lazy"
              alt="Laser-cut aileron ribs dry-fitted on support rods on the workshop floor">
       </a>
-      <figcaption><strong>Physical dry fit.</strong> Cut ribs placed on the rods to inspect fit before final integration.</figcaption>
+      <figcaption><strong>Physical dry fit.</strong> Earlier rib and rod parts assembled to inspect fit before final integration.</figcaption>
     </figure>
   </div>
 </section>

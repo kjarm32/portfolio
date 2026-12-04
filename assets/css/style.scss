@@ -300,7 +300,8 @@ body > header:first-child,
 }
 
 .featured-card[href="#aero-sae"] .featured-card-media img {
-  object-position: center 58%;
+  object-fit: contain;
+  background: #f0f1f1;
 }
 
 .featured-card-media.standardbots-render {
@@ -1198,10 +1199,10 @@ body > header:first-child,
   line-height: 1.65 !important;
 }
 
-.aero-sae-aircraft-photo img {
+.aero-sae-interface-photo img {
   height: 290px;
-  object-fit: cover;
-  object-position: center 57%;
+  object-fit: contain;
+  background: #f0f1f1;
 }
 
 .aero-sae-cad-hero {
