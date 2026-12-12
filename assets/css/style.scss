@@ -304,6 +304,11 @@ body > header:first-child,
   background: #f0f1f1;
 }
 
+.featured-card[href="#drone"] .featured-card-media img {
+  object-fit: contain;
+  background: #f0f1f1;
+}
+
 .featured-card-media.standardbots-render {
   background: #172630;
 }

@@ -1,11 +1,11 @@
 <nav class="portfolio-nav" aria-label="Portfolio navigation">
   <a class="portfolio-brand" href="#top">KA</a>
   <div class="portfolio-nav-links">
-    <a href="#bwb">Aircraft</a>
     <a href="#experience">Robotics</a>
     <a href="#aero-sae">Wing Hardware</a>
-    <a href="#hycube">Space</a>
     <a href="#drone">Drone</a>
+    <a href="#hycube">Space</a>
+    <a href="#bwb">Aircraft</a>
   </div>
 </nav>
 
@@ -15,14 +15,12 @@
   <div class="hero-copy">
     <p class="eyebrow">UC BERKELEY · MECHANICAL ENGINEERING ’28</p>
     <h1>Kevin Armstrong II</h1>
-    <p class="hero-title">Mechanical Design · Flight Hardware · Aerodynamics</p>
+    <p class="hero-title">Mechanical Design · Hardware Integration · Test</p>
     <p class="hero-summary">
-      I take mechanical and flight hardware from CAD through fabrication, assembly, and test.
+      I design mechanical and flight hardware from CAD through fabrication, assembly, and test.
       Analysis and measured results guide each design iteration.
     </p>
     <div class="hero-links">
-      <a class="hero-link" href="https://app.notion.com/p/Zipline-Aerodynamics-Presentation-Kevin-Armstrong-II-3f1f045049e780f89fbadf1b7cc8d9f6"
-         target="_blank" rel="noopener noreferrer">Aerodynamics Specific Work</a>
       <a class="hero-link" href="https://www.linkedin.com/in/kevin-armstrong-ii-647125319/"
          target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a class="hero-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kevarm2028@berkeley.edu"
@@ -41,19 +39,6 @@
   </header>
 
   <div class="featured-grid">
-    <a class="featured-card" href="#bwb">
-      <div class="featured-card-media">
-        <img src="assets/bwb_fog_hero.jpg"
-             alt="Fog flowing over the new blended-wing-body model in the wind tunnel">
-      </div>
-      <div class="featured-card-copy">
-        <span class="card-kicker">AERODYNAMICS + EXPERIMENTAL VALIDATION</span>
-        <h3>Blended-Wing-Body Aircraft</h3>
-        <p>Two linked test articles: the first mapped separation; the revised model explores its flow and force trends.</p>
-        <strong class="card-result">CAD → fabrication → physical test</strong>
-      </div>
-    </a>
-
     <a class="featured-card" href="#experience">
       <div class="featured-card-media standardbots-render">
         <img src="assets/Standard%20Bots%20RO1.png"
@@ -80,6 +65,19 @@
       </div>
     </a>
 
+    <a class="featured-card" href="#drone">
+      <div class="featured-card-media">
+        <img src="assets/dronee29Cadrender.png"
+             alt="CAD render of the printed drone payload housing">
+      </div>
+      <div class="featured-card-copy">
+        <span class="card-kicker">MECHANICAL DESIGN + FLIGHT TEST</span>
+        <h3>Drone Payload Integration</h3>
+        <p>Designed and fabricated a printed payload and dispensing mechanism, then tested the integrated aircraft in flight.</p>
+        <strong class="card-result">CAD → fabrication → indoor flight</strong>
+      </div>
+    </a>
+
     <a class="featured-card" href="#hycube">
       <div class="featured-card-media">
         <img src="assets/HyCubeINAir.png"
@@ -96,10 +94,325 @@
   </div>
 </section>
 
+<section id="experience" class="case-study standardbots-case">
+  <header class="case-header standardbots-header">
+    <div>
+      <p class="eyebrow">PROFESSIONAL EXPERIENCE · SUMMER 2026</p>
+      <h2 class="standardbots-title">Standard Bots <span>| Series C industrial robotics startup</span> <a class="company-website" href="https://standardbots.com/" target="_blank" rel="noopener noreferrer">Website ↗</a></h2>
+    </div>
+  </header>
+
+  <p class="case-lede standardbots-lede">
+    Designed and commissioned mechanical hardware and test infrastructure for six-axis industrial robots across CAD,
+    load-path analysis, static FEA, fabrication, assembly, instrumentation, and validation.
+    My work focused on applying representative loads, screening joint reliability before full robot assembly,
+    and building robust interfaces for high-load production test equipment.
+  </p>
+
+  <div class="metric-row three">
+    <div>
+      <strong>100 hr</strong>
+      <span>automated loaded burn-in</span>
+    </div>
+    <div>
+      <strong>&gt;2.5 kN·m</strong>
+      <span>momentary interface load verified</span>
+    </div>
+    <div>
+      <strong>1st at company</strong>
+      <span>loaded joint screening before full robot assembly</span>
+    </div>
+  </div>
+
+  <div class="standardbots-fixture-grid">
+    <figure class="figure-card">
+      <img class="fixture-image"
+           src="assets/standardbots_test_hardware.jpg"
+           alt="Loaded burn-in station fixture developed at Standard Bots">
+      <figcaption>
+        <strong>Automated loaded burn-in fixture.</strong>
+        Built station used to screen joints under representative load before full robot assembly.
+      </figcaption>
+    </figure>
+
+<figure class="figure-card">
+  <video class="cad-video"
+         autoplay muted loop playsinline controls preload="metadata"
+         poster="assets/standardbots_test_hardware.jpg">
+    <source src="assets/Loaded%20Burn-in%20View%20+%20Still.mp4" type="video/mp4">
+  </video>
+  <figcaption>
+    <strong>Exploded CAD sequence.</strong>
+    Fixture architecture, coupling stack, support structure, and test-side interfaces coming together.
+  </figcaption>
+</figure>
+
+  </div>
+
+  <div class="workstream-grid">
+    <article>
+      <span>01</span>
+      <h3>Automated load-testing station</h3>
+      <p>
+        Designed an automated pre-assembly burn-in station that applied representative torque during long-duration cycling,
+        integrated torque and position sensing, and screened joints before complete robot assembly.
+      </p>
+    </article>
+
+<article>
+  <span>02</span>
+  <h3>High-load dynamometer interface</h3>
+  <p>
+    Designed a precision mechanical interface and checked bolted, doweled, keyed, and shaft load paths
+    with hand calculations and static FEA before releasing the manufactured part.
+  </p>
+</article>
+
+<article>
+  <span>03</span>
+  <h3>Assembly, checkout + production support</h3>
+  <p>
+    Assembled and calibrated three complete robot arms, programmed checkout motion routines,
+    improved technician-facing build instructions, and trained technicians.
+  </p>
+</article>
+
+  </div>
+
+  <div class="evidence-grid">
+    <figure class="figure-card assembly-photo">
+      <img src="assets/standardbots_build_photo.jpg"
+           alt="Kevin Armstrong assembling and calibrating a Standard Bots industrial robot arm">
+      <figcaption>
+        <strong>Assembly + calibration.</strong>
+        Bringing up and validating a completed robot arm.
+      </figcaption>
+    </figure>
+
+<figure class="figure-card">
+  <video autoplay muted loop playsinline controls preload="metadata"
+         poster="assets/standardbots_motion_poster.jpg">
+    <source src="assets/standardbots_motion_routine.mp4" type="video/mp4">
+  </video>
+  <figcaption>
+    <strong>Checkout routine.</strong>
+    Arm executing a motion routine I programmed while bringing up the completed assembly.
+  </figcaption>
+</figure>
+
+  </div>
+</section>
+
+<section id="aero-sae" class="case-study compact-case aero-sae-case">
+  <header class="case-header">
+    <p class="eyebrow">CAL AERO SAE · 2026–27 AIRCRAFT</p>
+    <h2>Upper Wing Structures &amp; Aileron</h2>
+    <p class="case-subtitle">Rib layout · lightening cutouts · independent hinge</p>
+  </header>
+
+  <div class="aero-sae-intro">
+    <div class="aero-sae-copy">
+      <p>
+        I generated the upper-wing ribs from the CH10 airfoil and spanwise lift data,
+        then used a Python search to set repeatable rib spacing under preliminary bending,
+        deflection, and covering-sag limits. The current CAD has 14 rib stations per half
+        and uses 3.175 mm balsa.
+      </p>
+      <p>
+        I added rounded cutouts to the fixed ribs and modeled an aileron with two separate
+        hinge supports and its own box spar. The cutouts remove an estimated 53.1 g across
+        both upper rib sets; final spar fit, hinge hardware, and structural validation remain open.
+      </p>
+    </div>
+    <figure class="figure-card aero-sae-interface-photo">
+      <a href="assets/aero_sae_upper_wing_hinge_detail_2026.png" target="_blank" rel="noopener noreferrer"
+         aria-label="Open full-size current upper-wing aileron interface CAD view">
+        <img src="assets/aero_sae_upper_wing_hinge_detail_2026.png" loading="lazy"
+             alt="Close CAD view of fixed and moving upper-wing ribs at the aileron interface">
+      </a>
+      <figcaption><strong>Aileron interface CAD.</strong> Split ribs and support rods; bushing fit and full travel still need verification.</figcaption>
+    </figure>
+  </div>
+
+  <figure class="figure-card aero-sae-cad-hero">
+    <a href="assets/aero_sae_upper_wing_cad_2026.png" target="_blank" rel="noopener noreferrer"
+       aria-label="Open full-size current upper-wing assembly CAD view">
+      <img src="assets/aero_sae_upper_wing_cad_2026.png" loading="lazy"
+           alt="Upper-wing CAD assembly showing lightened ribs, tapered box main spar, and aileron section">
+    </a>
+    <figcaption><strong>Current upper-wing CAD.</strong> Lightened fixed ribs and aileron geometry around a teammate-designed tapered box main spar.</figcaption>
+  </figure>
+
+  <div class="aero-sae-build-grid">
+    <figure class="figure-card">
+      <a href="assets/aero_sae_aileron_laser_cut.jpg" target="_blank" rel="noopener noreferrer"
+         aria-label="Open full-size photo of laser-cut aileron pieces">
+        <img src="assets/aero_sae_aileron_laser_cut.jpg" loading="lazy"
+             alt="Laser-cut plywood wing and aileron rib pieces laid out on a cutting mat">
+      </a>
+      <figcaption><strong>Laser-cut prototype.</strong> Earlier plywood rib parts used for fit checks.</figcaption>
+    </figure>
+    <figure class="figure-card">
+      <a href="assets/aero_sae_aileron_dry_fit.jpeg" target="_blank" rel="noopener noreferrer"
+         aria-label="Open full-size photo of the aileron prototype dry fit">
+        <img src="assets/aero_sae_aileron_dry_fit.jpeg" loading="lazy"
+             alt="Laser-cut aileron ribs dry-fitted on support rods on the workshop floor">
+      </a>
+      <figcaption><strong>Physical dry fit.</strong> Earlier rib and rod parts assembled to inspect fit before final integration.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="drone" class="case-study compact-case">
+  <header class="case-header">
+    <div>
+      <p class="eyebrow">MECHANICAL DESIGN AND FLIGHT TEST</p>
+      <h2>Drone Payload Integration</h2>
+    </div>
+  </header>
+
+  <p class="case-lede drone-lede">
+    Designed and fabricated a 3D-printed payload with a seed-dispensing mechanism for a DJI quadcopter,
+    then flew the integrated aircraft indoors.
+  </p>
+
+  <div class="media-grid two drone-hero">
+    <figure class="figure-card drone-flight-card">
+      <video id="drone-flight-video" autoplay muted playsinline controls preload="metadata" poster="assets/drone_indoor_flight_focused_poster.jpg"
+             aria-label="Two aircraft-focused views of the DJI quadcopter carrying the printed payload in indoor flight">
+        <source src="assets/drone_indoor_flight_focused.mp4" type="video/mp4">
+        Your browser does not support this video.
+      </video>
+      <figcaption><strong>Indoor flight test.</strong> Close and wide views of the aircraft carrying the printed payload.</figcaption>
+    </figure>
+    <figure class="figure-card drone-cad-card">
+      <img src="assets/dronee29Cadrender.png"
+           alt="CAD render of the printed drone payload housing">
+      <figcaption><strong>Design CAD.</strong> Printed hopper/body, mounting interface, and service-access geometry.</figcaption>
+    </figure>
+  </div>
+
+  <div class="metric-grid four">
+    <div class="metric"><strong>15 mph</strong><span>CFD forward-flight condition</span></div>
+    <div class="metric"><strong>3.94 N</strong><span>predicted drag</span></div>
+    <div class="metric"><strong>0.926 N</strong><span>predicted lift</span></div>
+    <div class="metric"><strong>−0.044 N</strong><span>predicted side force</span></div>
+  </div>
+
+  <div class="drone-body-grid">
+    <div class="drone-copy">
+      <p>
+        External payloads can alter an aircraft’s mass distribution, aerodynamics, stability, and controllability,
+        so the attachment had to be engineered as part of the flight vehicle.
+        I designed the mounting placement, aerodynamic outer geometry, maintenance access, and print-ready
+        geometry for the ABS payload. Indoor flight testing showed the aircraft carrying the attachment.
+      </p>
+      <p>
+        I ran a 15 mph CFD study that predicted 3.94 N drag, 0.926 N lift, and −0.044 N side force.
+        The initial geometry showed unfavorable leading-edge separation, so I redesigned the forward face
+        from flat to curved to improve aerodynamic integration before final flight testing.
+      </p>
+      <p>
+        The payload also required a compact dispensing mechanism: a gravity-fed hopper/ramp with a belt-driven drivetrain,
+        4.875:1 HTD reduction (16T → 78T), printed pulleys, interference-fit bearings,
+        and a custom shaft/bearing stack packaged beneath the hopper.
+      </p>
+    </div>
+
+<figure class="figure-card drone-cfd-pair">
+  <div class="drone-cfd-inner">
+    <img src="assets/e29DronePressure.png"
+         alt="Static pressure result for the drone seed-dispersal attachment at 15 mph">
+    <img src="assets/e29dronevel.png"
+         alt="Velocity field result for the drone seed-dispersal attachment at 15 mph">
+  </div>
+  <figcaption><strong>15 mph CFD.</strong> Pressure and velocity fields used to quantify loads and drive the leading-edge redesign.</figcaption>
+</figure>
+
+  </div>
+</section>
+
+<section id="hycube" class="case-study compact-case">
+  <header class="case-header">
+    <div>
+      <p class="eyebrow">NASA MINNESOTA SPACE GRANT</p>
+      <h2>HyCUBE Hypersonic Reentry Vehicle</h2>
+      <p class="case-subtitle">University of Minnesota Small Satellite Program</p>
+    </div>
+  </header>
+
+  <div class="media-grid two hycube-context">
+    <figure class="figure-card">
+      <img src="assets/HyCubeINAir.png"
+           alt="HyCUBE payload during high-altitude flight">
+      <figcaption><strong>High-altitude flight.</strong> HyCUBE payload during the balloon mission.</figcaption>
+    </figure>
+
+<figure class="figure-card">
+  <img src="assets/hycube_calibration_rig.jpeg"
+       alt="Thermocouple calibration bench with probes, heat source, and Arduino-based breadboard electronics">
+  <figcaption><strong>Instrumented bench rig.</strong> Thermocouple probes, a controlled heat source, and the Arduino-based readout used for calibration.</figcaption>
+</figure>
+
+  </div>
+
+  <div class="hycube-detail-grid">
+    <div class="hycube-copy-panel">
+      <p class="case-lede">
+        Hypersonic entry exposes vehicles to extreme aerothermal heating, making reliable temperature measurements essential for validating thermal-protection-system performance.
+        Built, wired, and programmed a thermocouple calibration rig for flight instrumentation,
+        then characterized probe configurations against a reference and supported payload integration,
+        high-altitude flight operations, recovery, and post-flight validation.
+      </p>
+
+  <div class="hycube-contributions">
+    <article>
+      <h3>Calibration &amp; analysis</h3>
+      <p>Used Arduino DAQ and cold-junction compensation to characterize probes from 50–155°C with regression and agreement analysis.</p>
+    </article>
+    <article>
+      <h3>Flight integration</h3>
+      <p>Secured payload hardware, tracked Iridium telemetry to approximately 90,000 ft, recovered the payload, and validated post-flight data.</p>
+    </article>
+  </div>
+
+  <div class="metric-grid two">
+    <div class="metric">
+      <strong>50–155°C</strong>
+      <span>probe characterization range</span>
+    </div>
+    <div class="metric">
+      <strong>~90,000 ft</strong>
+      <span>high-altitude flight and recovery</span>
+    </div>
+  </div>
+</div>
+
+<figure class="figure-card hycube-build-photo">
+  <img src="assets/hycube_soldering.jpeg"
+       alt="Kevin Armstrong soldering thermocouple readout electronics at the workbench">
+  <figcaption><strong>Hands-on instrumentation.</strong> Assembling and wiring the readout hardware before calibration.</figcaption>
+</figure>
+
+<figure class="figure-card hycube-ground-photo">
+  <img src="assets/hycube_balloon_preflight.jpeg"
+       alt="Kevin Armstrong integrating the HyCUBE payload before balloon release">
+  <figcaption><strong>Preflight integration.</strong> Securing payload hardware before balloon release.</figcaption>
+</figure>
+
+<figure class="figure-card hycube-plot-card">
+  <img src="assets/hycube_validation_2up.png"
+       alt="HyCUBE thermocouple parity and temperature-error validation plots">
+  <figcaption><strong>Calibration validation.</strong> Measured parity and residual error across the 50–155°C probe-characterization range.</figcaption>
+</figure>
+
+  </div>
+</section>
+
 <section id="bwb" class="case-study">
   <header class="case-header split">
     <div>
-      <p class="eyebrow">EXPERIMENTAL AERODYNAMICS</p>
+      <p class="eyebrow">AIRCRAFT DESIGN + WIND-TUNNEL TESTING</p>
       <h2>Blended-Wing-Body Aircraft</h2>
     </div>
 
@@ -303,253 +616,6 @@
   </details>
 </section>
 
-<section id="experience" class="case-study standardbots-case">
-  <header class="case-header standardbots-header">
-    <div>
-      <p class="eyebrow">PROFESSIONAL EXPERIENCE · SUMMER 2026</p>
-      <h2 class="standardbots-title">Standard Bots <span>| Series C industrial robotics startup</span> <a class="company-website" href="https://standardbots.com/" target="_blank" rel="noopener noreferrer">Website ↗</a></h2>
-    </div>
-  </header>
-
-  <p class="case-lede standardbots-lede">
-    Designed and commissioned mechanical hardware and test infrastructure for six-axis industrial robots across CAD,
-    load-path analysis, static FEA, fabrication, assembly, instrumentation, and validation.
-    My work focused on applying representative loads, screening joint reliability before full robot assembly,
-    and building robust interfaces for high-load production test equipment.
-  </p>
-
-  <div class="metric-row three">
-    <div>
-      <strong>100 hr</strong>
-      <span>automated loaded burn-in</span>
-    </div>
-    <div>
-      <strong>&gt;2.5 kN·m</strong>
-      <span>momentary interface load verified</span>
-    </div>
-    <div>
-      <strong>1st at company</strong>
-      <span>loaded joint screening before full robot assembly</span>
-    </div>
-  </div>
-
-  <div class="standardbots-fixture-grid">
-    <figure class="figure-card">
-      <img class="fixture-image"
-           src="assets/standardbots_test_hardware.jpg"
-           alt="Loaded burn-in station fixture developed at Standard Bots">
-      <figcaption>
-        <strong>Automated loaded burn-in fixture.</strong>
-        Built station used to screen joints under representative load before full robot assembly.
-      </figcaption>
-    </figure>
-
-<figure class="figure-card">
-  <video class="cad-video"
-         autoplay muted loop playsinline controls preload="metadata"
-         poster="assets/standardbots_test_hardware.jpg">
-    <source src="assets/Loaded%20Burn-in%20View%20+%20Still.mp4" type="video/mp4">
-  </video>
-  <figcaption>
-    <strong>Exploded CAD sequence.</strong>
-    Fixture architecture, coupling stack, support structure, and test-side interfaces coming together.
-  </figcaption>
-</figure>
-
-  </div>
-
-  <div class="workstream-grid">
-    <article>
-      <span>01</span>
-      <h3>Automated load-testing station</h3>
-      <p>
-        Designed an automated pre-assembly burn-in station that applied representative torque during long-duration cycling,
-        integrated torque and position sensing, and screened joints before complete robot assembly.
-      </p>
-    </article>
-
-<article>
-  <span>02</span>
-  <h3>High-load dynamometer interface</h3>
-  <p>
-    Designed a precision mechanical interface and checked bolted, doweled, keyed, and shaft load paths
-    with hand calculations and static FEA before releasing the manufactured part.
-  </p>
-</article>
-
-<article>
-  <span>03</span>
-  <h3>Assembly, checkout + production support</h3>
-  <p>
-    Assembled and calibrated three complete robot arms, programmed checkout motion routines,
-    improved technician-facing build instructions, and trained technicians.
-  </p>
-</article>
-
-  </div>
-
-  <div class="evidence-grid">
-    <figure class="figure-card assembly-photo">
-      <img src="assets/standardbots_build_photo.jpg"
-           alt="Kevin Armstrong assembling and calibrating a Standard Bots industrial robot arm">
-      <figcaption>
-        <strong>Assembly + calibration.</strong>
-        Bringing up and validating a completed robot arm.
-      </figcaption>
-    </figure>
-
-<figure class="figure-card">
-  <video autoplay muted loop playsinline controls preload="metadata"
-         poster="assets/standardbots_motion_poster.jpg">
-    <source src="assets/standardbots_motion_routine.mp4" type="video/mp4">
-  </video>
-  <figcaption>
-    <strong>Checkout routine.</strong>
-    Arm executing a motion routine I programmed while bringing up the completed assembly.
-  </figcaption>
-</figure>
-
-  </div>
-</section>
-
-<section id="aero-sae" class="case-study compact-case aero-sae-case">
-  <header class="case-header">
-    <p class="eyebrow">CAL AERO SAE · 2026–27 AIRCRAFT</p>
-    <h2>Upper Wing Structures &amp; Aileron</h2>
-    <p class="case-subtitle">Rib layout · lightening cutouts · independent hinge</p>
-  </header>
-
-  <div class="aero-sae-intro">
-    <div class="aero-sae-copy">
-      <p>
-        I generated the upper-wing ribs from the CH10 airfoil and spanwise lift data,
-        then used a Python search to set repeatable rib spacing under preliminary bending,
-        deflection, and covering-sag limits. The current CAD has 14 rib stations per half
-        and uses 3.175 mm balsa.
-      </p>
-      <p>
-        I added rounded cutouts to the fixed ribs and modeled an aileron with two separate
-        hinge supports and its own box spar. The cutouts remove an estimated 53.1 g across
-        both upper rib sets; final spar fit, hinge hardware, and structural validation remain open.
-      </p>
-    </div>
-    <figure class="figure-card aero-sae-interface-photo">
-      <a href="assets/aero_sae_upper_wing_hinge_detail_2026.png" target="_blank" rel="noopener noreferrer"
-         aria-label="Open full-size current upper-wing aileron interface CAD view">
-        <img src="assets/aero_sae_upper_wing_hinge_detail_2026.png" loading="lazy"
-             alt="Close CAD view of fixed and moving upper-wing ribs at the aileron interface">
-      </a>
-      <figcaption><strong>Aileron interface CAD.</strong> Split ribs and support rods; bushing fit and full travel still need verification.</figcaption>
-    </figure>
-  </div>
-
-  <figure class="figure-card aero-sae-cad-hero">
-    <a href="assets/aero_sae_upper_wing_cad_2026.png" target="_blank" rel="noopener noreferrer"
-       aria-label="Open full-size current upper-wing assembly CAD view">
-      <img src="assets/aero_sae_upper_wing_cad_2026.png" loading="lazy"
-           alt="Upper-wing CAD assembly showing lightened ribs, tapered box main spar, and aileron section">
-    </a>
-    <figcaption><strong>Current upper-wing CAD.</strong> Lightened fixed ribs and aileron geometry around a teammate-designed tapered box main spar.</figcaption>
-  </figure>
-
-  <div class="aero-sae-build-grid">
-    <figure class="figure-card">
-      <a href="assets/aero_sae_aileron_laser_cut.jpg" target="_blank" rel="noopener noreferrer"
-         aria-label="Open full-size photo of laser-cut aileron pieces">
-        <img src="assets/aero_sae_aileron_laser_cut.jpg" loading="lazy"
-             alt="Laser-cut plywood wing and aileron rib pieces laid out on a cutting mat">
-      </a>
-      <figcaption><strong>Laser-cut prototype.</strong> Earlier plywood rib parts used for fit checks.</figcaption>
-    </figure>
-    <figure class="figure-card">
-      <a href="assets/aero_sae_aileron_dry_fit.jpeg" target="_blank" rel="noopener noreferrer"
-         aria-label="Open full-size photo of the aileron prototype dry fit">
-        <img src="assets/aero_sae_aileron_dry_fit.jpeg" loading="lazy"
-             alt="Laser-cut aileron ribs dry-fitted on support rods on the workshop floor">
-      </a>
-      <figcaption><strong>Physical dry fit.</strong> Earlier rib and rod parts assembled to inspect fit before final integration.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section id="hycube" class="case-study compact-case">
-  <header class="case-header">
-    <div>
-      <p class="eyebrow">NASA MINNESOTA SPACE GRANT</p>
-      <h2>HyCUBE Hypersonic Reentry Vehicle</h2>
-      <p class="case-subtitle">University of Minnesota Small Satellite Program</p>
-    </div>
-  </header>
-
-  <div class="media-grid two hycube-context">
-    <figure class="figure-card">
-      <img src="assets/HyCubeINAir.png"
-           alt="HyCUBE payload during high-altitude flight">
-      <figcaption><strong>High-altitude flight.</strong> HyCUBE payload during the balloon mission.</figcaption>
-    </figure>
-
-<figure class="figure-card">
-  <img src="assets/hycube_calibration_rig.jpeg"
-       alt="Thermocouple calibration bench with probes, heat source, and Arduino-based breadboard electronics">
-  <figcaption><strong>Instrumented bench rig.</strong> Thermocouple probes, a controlled heat source, and the Arduino-based readout used for calibration.</figcaption>
-</figure>
-
-  </div>
-
-  <div class="hycube-detail-grid">
-    <div class="hycube-copy-panel">
-      <p class="case-lede">
-        Hypersonic entry exposes vehicles to extreme aerothermal heating, making reliable temperature measurements essential for validating thermal-protection-system performance.
-        Built, wired, and programmed a thermocouple calibration rig for flight instrumentation,
-        then characterized probe configurations against a reference and supported payload integration,
-        high-altitude flight operations, recovery, and post-flight validation.
-      </p>
-
-  <div class="hycube-contributions">
-    <article>
-      <h3>Calibration &amp; analysis</h3>
-      <p>Used Arduino DAQ and cold-junction compensation to characterize probes from 50–155°C with regression and agreement analysis.</p>
-    </article>
-    <article>
-      <h3>Flight integration</h3>
-      <p>Secured payload hardware, tracked Iridium telemetry to approximately 90,000 ft, recovered the payload, and validated post-flight data.</p>
-    </article>
-  </div>
-
-  <div class="metric-grid two">
-    <div class="metric">
-      <strong>50–155°C</strong>
-      <span>probe characterization range</span>
-    </div>
-    <div class="metric">
-      <strong>~90,000 ft</strong>
-      <span>high-altitude flight and recovery</span>
-    </div>
-  </div>
-</div>
-
-<figure class="figure-card hycube-build-photo">
-  <img src="assets/hycube_soldering.jpeg"
-       alt="Kevin Armstrong soldering thermocouple readout electronics at the workbench">
-  <figcaption><strong>Hands-on instrumentation.</strong> Assembling and wiring the readout hardware before calibration.</figcaption>
-</figure>
-
-<figure class="figure-card hycube-ground-photo">
-  <img src="assets/hycube_balloon_preflight.jpeg"
-       alt="Kevin Armstrong integrating the HyCUBE payload before balloon release">
-  <figcaption><strong>Preflight integration.</strong> Securing payload hardware before balloon release.</figcaption>
-</figure>
-
-<figure class="figure-card hycube-plot-card">
-  <img src="assets/hycube_validation_2up.png"
-       alt="HyCUBE thermocouple parity and temperature-error validation plots">
-  <figcaption><strong>Calibration validation.</strong> Measured parity and residual error across the 50–155°C probe-characterization range.</figcaption>
-</figure>
-
-  </div>
-</section>
-
-
 <section id="rotorcraft" class="case-study compact-case">
   <header class="case-header split">
     <div>
@@ -621,75 +687,6 @@
     eight-state tracking error at 900× scale, grouped across longitudinal, lateral-directional, and
     vertical-pitch channels. This is simulation visualization, not a geographic path or flight-test footage.</span>
   </figcaption>
-</figure>
-
-  </div>
-</section>
-
-<section id="drone" class="case-study compact-case">
-  <header class="case-header">
-    <div>
-      <p class="eyebrow">MECHANICAL DESIGN AND FLIGHT TEST</p>
-      <h2>Drone Payload Integration</h2>
-    </div>
-  </header>
-
-  <p class="case-lede drone-lede">
-    Designed and fabricated a 3D-printed payload with a seed-dispensing mechanism for a DJI quadcopter,
-    then flew the integrated aircraft indoors.
-  </p>
-
-  <div class="media-grid two drone-hero">
-    <figure class="figure-card drone-flight-card">
-      <video id="drone-flight-video" autoplay muted playsinline controls preload="metadata" poster="assets/drone_indoor_flight_focused_poster.jpg"
-             aria-label="Two aircraft-focused views of the DJI quadcopter carrying the printed payload in indoor flight">
-        <source src="assets/drone_indoor_flight_focused.mp4" type="video/mp4">
-        Your browser does not support this video.
-      </video>
-      <figcaption><strong>Indoor flight test.</strong> Close and wide views of the aircraft carrying the printed payload.</figcaption>
-    </figure>
-    <figure class="figure-card drone-cad-card">
-      <img src="assets/dronee29Cadrender.png"
-           alt="CAD render of the printed drone payload housing">
-      <figcaption><strong>Design CAD.</strong> Printed hopper/body, mounting interface, and service-access geometry.</figcaption>
-    </figure>
-  </div>
-
-  <div class="metric-grid four">
-    <div class="metric"><strong>15 mph</strong><span>CFD forward-flight condition</span></div>
-    <div class="metric"><strong>3.94 N</strong><span>predicted drag</span></div>
-    <div class="metric"><strong>0.926 N</strong><span>predicted lift</span></div>
-    <div class="metric"><strong>−0.044 N</strong><span>predicted side force</span></div>
-  </div>
-
-  <div class="drone-body-grid">
-    <div class="drone-copy">
-      <p>
-        External payloads can alter an aircraft’s mass distribution, aerodynamics, stability, and controllability,
-        so the attachment had to be engineered as part of the flight vehicle.
-        I designed the mounting placement, aerodynamic outer geometry, maintenance access, and print-ready
-        geometry for the ABS payload. Indoor flight testing showed the aircraft carrying the attachment.
-      </p>
-      <p>
-        I ran a 15 mph CFD study that predicted 3.94 N drag, 0.926 N lift, and −0.044 N side force.
-        The initial geometry showed unfavorable leading-edge separation, so I redesigned the forward face
-        from flat to curved to improve aerodynamic integration before final flight testing.
-      </p>
-      <p>
-        The payload also required a compact dispensing mechanism: a gravity-fed hopper/ramp with a belt-driven drivetrain,
-        4.875:1 HTD reduction (16T → 78T), printed pulleys, interference-fit bearings,
-        and a custom shaft/bearing stack packaged beneath the hopper.
-      </p>
-    </div>
-
-<figure class="figure-card drone-cfd-pair">
-  <div class="drone-cfd-inner">
-    <img src="assets/e29DronePressure.png"
-         alt="Static pressure result for the drone seed-dispersal attachment at 15 mph">
-    <img src="assets/e29dronevel.png"
-         alt="Velocity field result for the drone seed-dispersal attachment at 15 mph">
-  </div>
-  <figcaption><strong>15 mph CFD.</strong> Pressure and velocity fields used to quantify loads and drive the leading-edge redesign.</figcaption>
 </figure>
 
   </div>
